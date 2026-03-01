@@ -1,0 +1,7 @@
+{
+  "name": "Spice Garden Restaurant",
+  "description": "An elegant, mobile-first website for Spice Garden Restaurant featuring digital menus, online reservations, and an AI-powered flavor assistant.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
